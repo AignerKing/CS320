@@ -1,0 +1,13 @@
+# CS 320 Software Testing, Automation, QA
+
+## How can I ensure that my code, program, or software is functional and secure?
+
+I can make sure my software works correctly by testing it throughout the development process. In this course, I used unit tests to check different parts of my code and make sure they worked as expected. ors correctly.
+
+## How do I interpret user needs and incorporate them into a program?
+
+I start by reviewing the requirements to understand what the user needs the program to do. I then use those requirements when creating my code and tests. 
+
+## How do I approach designing software?
+
+First make sure I understand what the program needs to do. Then I work on each part one step at a time. I test my code as I go to make sure everything works correctly. If I find a problem I go back and fix it before moving forward. This helps me keep my code organized and makes the program easier to complete.
